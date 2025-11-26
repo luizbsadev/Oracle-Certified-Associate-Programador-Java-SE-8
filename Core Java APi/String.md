@@ -5,7 +5,7 @@
 String nome = "Luiz";
 String sobrenome = new String("Barbosa");
 ```
-Ambas as formas funcionam, mas a primeira é cria o objeto na String Pool e a segunda cria tanto na heap quanto na String pool(Caso já não exista na Pool).
+Ambas as formas funcionam, mas a primeira cria o objeto na String Pool e a segunda cria tanto na heap quanto na String pool(Caso já não exista na Pool).
 
 ## Imutabilidade
 A String é um objeto imutavel, quando mudamos ela estamos apontando para outro objeto e não alterando o objeto inicial.
